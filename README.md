@@ -1,115 +1,115 @@
-# 📊 Amazon Sales Performance Analysis using Microsoft Excel
+# 📊 Amazon Sales Performance Analysis | Microsoft Excel
 
-## 📌 Project Overview
+An Excel-based sales analysis project that explores order-level Amazon sales data and presents business-focused insights through summary sheets and a dashboard.
 
-This project analyzes Amazon sales data using Microsoft Excel to uncover valuable business insights. The analysis includes data cleaning, PivotTables, PivotCharts, KPI creation, and an interactive dashboard.
+## 🎯 Project Objective
 
-The objective is to help businesses understand sales performance, customer behavior, payment preferences, and order status.
+Analyze sales performance across product categories, products, customer locations, payment methods, order statuses, and customers. The goal is to turn raw order data into clear summaries that can support business decisions.
 
----
+## 📁 Repository Contents
 
-## 🎯 Objectives
+| File | Description |
+|---|---|
+| `Amazon_Sales__Analysis_Final.xlsx` | Main Excel workbook containing the dashboard, raw and cleaned data, and analysis summary sheets |
+| `amazon_sales_raw.csv` | Source dataset |
+| `amazon_sales_cleaned.csv` | Cleaned dataset with additional analysis fields |
+| `Dashboard_Top.png` | Upper section of the dashboard |
+| `Dashboard_bottom.png` | Lower section of the dashboard |
 
-- Analyze category-wise total sales
-- Identify top-selling products
-- Analyze city-wise sales performance
-- Study payment method usage
-- Analyze order status distribution
-- Identify top customers based on spending
-- Build an interactive Excel dashboard
+## 📌 Dataset Overview
 
----
+The supplied source dataset contains **250 order records** and **11 original columns**.
 
-## 📂 Dataset Information
+**Original fields:** Order ID, Date, Product, Category, Price, Quantity, Total Sales, Customer Name, Customer Location, Payment Method, and Status.
 
-- **Total Records:** 251
-- **Total Columns:** 11
+The cleaned dataset contains **14 columns**. In addition to the original fields, it includes:
+- `Month`
+- `Day of Week`
+- `Order Status Flag`
 
-### Dataset Columns
+The order dates in the dataset range from **February 2, 2025 to April 2, 2025**.
 
-- Order ID
-- Date
-- Product
-- Category
-- Price
-- Quantity
-- Total Sales
-- Customer Name
-- Customer Location
-- Payment Method
-- Status
-
----
-
-## 🛠️ Tools & Skills Used
+## 🛠️ Tools and Excel Skills
 
 - Microsoft Excel
-- Excel Tables
-- Data Cleaning
-- PivotTables
-- PivotCharts
-- Excel Formulas
-- KPI Cards
-- Slicers
-- Dashboard Design
+- Data cleaning and date formatting
+- Excel formulas
+- Summary and analysis worksheets
+- KPI reporting
+- Dashboard design and data visualization
 
----
+## 🔎 Analysis Areas
 
-## 📊 Dashboard Features
+The workbook includes separate analysis sheets for:
 
-- 💰 Total Sales KPI
-- 📦 Total Orders KPI
-- 💵 Average Order Value
-- 📈 Category-wise Sales
-- 🛍️ Product-wise Performance
-- 🌍 City-wise Sales
-- 💳 Payment Method Distribution
-- 🚚 Order Status Distribution
-- ⭐ Top Customers
-- 🎛️ Interactive Slicers
+1. **Category Summary** — sales, order count, and average order value by category.
+2. **Product Summary** — product-level sales performance.
+3. **City Summary** — sales by customer location.
+4. **Payment Summary** — order count, sales, and order share by payment method.
+5. **Status Summary** — order count, sales, and order share by order status.
+6. **Top Customers** — customers ranked by total spending.
+7. **Dashboard** — key performance indicators and visual summaries.
 
----
+## 📈 Dashboard Preview
 
-## 📸 Dashboard Preview
+### Dashboard — Top Section
 
-> *(Replace the image path if you later move the screenshot into an `Images` folder.)*
+![Amazon Sales Dashboard - Top](Dashboard_Top.png)
 
-```markdown
-![Dashboard](Dashboard.png)
-```
+### Dashboard — Bottom Section
 
----
+![Amazon Sales Dashboard - Bottom](Dashboard_bottom.png)
 
-## 📁 Project Workflow
+## 💡 Dataset Highlights
 
-1. Data Collection
-2. Data Cleaning
-3. Data Preprocessing
-4. PivotTable Analysis
-5. PivotChart Creation
-6. Dashboard Development
-7. Business Insights
+The following figures are calculated from the included cleaned CSV file:
 
----
+| Metric | Result |
+|---|---:|
+| Total orders | 250 |
+| Total sales | 243,845 |
+| Average order value | 975.38 |
+| Total quantity | 714 |
+| Unique products | 10 |
+| Unique customers | 10 |
 
-## 🚀 Key Skills Demonstrated
+### Observations
 
-- Data Analysis
-- Business Intelligence
-- Dashboard Design
-- Excel Reporting
-- Data Visualization
-- Analytical Thinking
+- **Electronics** is the highest-sales category in the dataset, with sales of **129,950**.
+- **Home Appliances** is the second-highest category, with sales of **105,000**.
+- **Refrigerator** is the top product by sales, generating **78,000**.
+- **PayPal** is the most frequently used payment method, with **60 orders**.
+- The order-status values in the supplied data are **Completed (88)**, **Pending (85)**, and **Cancelled (77)**.
 
----
+*These are descriptive results from this dataset and should not be interpreted as trends for all Amazon sales.*
+
+## 🔄 Project Workflow
+
+1. Load and review the raw sales data.
+2. Clean and prepare the data in Excel.
+3. Add derived date and order-status fields.
+4. Build category, product, location, payment, status, and customer summaries.
+5. Create KPI reporting and dashboard visualizations.
+6. Review the results to identify key sales patterns.
+
+## 🚀 Skills Demonstrated
+
+- Data preparation and cleaning
+- Exploratory sales analysis
+- Excel formulas and summary reporting
+- KPI analysis
+- Data visualization and dashboard development
+- Communicating business observations from data
 
 ## 👨‍💻 Author
 
-**Samarth Amale**
+**Samarth Amale**  
+B.Tech — Data Science  
+Aspiring Data Analyst
 
-- 🎓 B.Tech in Data Science
-- 📊 Aspiring Data Analyst
+- GitHub: [samarthamle](https://github.com/samarthamle)
+- LinkedIn: [Samarth Amale](https://www.linkedin.com/in/samarth-amale-744a7325a/)
 
 ---
 
-⭐ If you found this project helpful, consider giving this repository a star!
+If you find this project useful, feel free to ⭐ the repository.
